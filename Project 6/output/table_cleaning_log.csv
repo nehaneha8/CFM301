@@ -1,0 +1,207 @@
+,dataset,step,affected,remaining,note
+0,CPI SA,Exact duplicate rows removed,0,418,
+1,CPI SA,Different values on the same date (stop if nonzero),0,418,
+2,CPI SA,Unparseable dates (stop if nonzero),0,418,
+3,CPI SA,Source values published as missing (.. or F),0,418,
+4,CPI SA,"Interior calendar gaps (left missing, not filled)",0,418,coverage 1992-01 to 2026-10
+5,CPI ex food & energy SA,Exact duplicate rows removed,0,418,
+6,CPI ex food & energy SA,Different values on the same date (stop if nonzero),0,418,
+7,CPI ex food & energy SA,Unparseable dates (stop if nonzero),0,418,
+8,CPI ex food & energy SA,Source values published as missing (.. or F),0,418,
+9,CPI ex food & energy SA,"Interior calendar gaps (left missing, not filled)",0,418,coverage 1992-01 to 2026-10
+10,CPI NSA,Exact duplicate rows removed,0,562,
+11,CPI NSA,Different values on the same date (stop if nonzero),0,562,
+12,CPI NSA,Unparseable dates (stop if nonzero),0,562,
+13,CPI NSA,Source values published as missing (.. or F),0,562,
+14,CPI NSA,"Interior calendar gaps (left missing, not filled)",0,562,coverage 1980-01 to 2026-10
+15,CPI rent NSA,Exact duplicate rows removed,0,562,
+16,CPI rent NSA,Different values on the same date (stop if nonzero),0,562,
+17,CPI rent NSA,Unparseable dates (stop if nonzero),0,562,
+18,CPI rent NSA,Source values published as missing (.. or F),0,562,
+19,CPI rent NSA,"Interior calendar gaps (left missing, not filled)",0,562,coverage 1980-01 to 2026-10
+20,CPI shelter NSA,Exact duplicate rows removed,0,562,
+21,CPI shelter NSA,Different values on the same date (stop if nonzero),0,562,
+22,CPI shelter NSA,Unparseable dates (stop if nonzero),0,562,
+23,CPI shelter NSA,Source values published as missing (.. or F),0,562,
+24,CPI shelter NSA,"Interior calendar gaps (left missing, not filled)",0,562,coverage 1980-01 to 2026-10
+25,CPI-trim,Exact duplicate rows removed,0,454,
+26,CPI-trim,Different values on the same date (stop if nonzero),0,454,
+27,CPI-trim,Unparseable dates (stop if nonzero),0,454,
+28,CPI-trim,Source values published as missing (.. or F),0,454,
+29,CPI-trim,"Interior calendar gaps (left missing, not filled)",0,454,coverage 1989-01 to 2026-10
+30,CPI-median,Exact duplicate rows removed,0,454,
+31,CPI-median,Different values on the same date (stop if nonzero),0,454,
+32,CPI-median,Unparseable dates (stop if nonzero),0,454,
+33,CPI-median,Source values published as missing (.. or F),0,454,
+34,CPI-median,"Interior calendar gaps (left missing, not filled)",0,454,coverage 1989-01 to 2026-10
+35,CPIX SA,Exact duplicate rows removed,0,934,
+36,CPIX SA,Different values on the same date (stop if nonzero),0,934,
+37,CPIX SA,Unparseable dates (stop if nonzero),0,934,
+38,CPIX SA,Source values published as missing (.. or F),356,578,..: 356
+39,CPIX SA,"Interior calendar gaps (left missing, not filled)",0,578,coverage 1978-09 to 2026-10
+40,T-bill 3m,Exact duplicate rows removed,0,779,
+41,T-bill 3m,Different values on the same date (stop if nonzero),0,779,
+42,T-bill 3m,Unparseable dates (stop if nonzero),0,779,
+43,T-bill 3m,Source values published as missing (.. or F),4,775,..: 4
+44,T-bill 3m,"Interior calendar gaps (left missing, not filled)",4,775,coverage 1962-01 to 2026-11
+45,GoC 10y (last Wed),Exact duplicate rows removed,0,779,
+46,GoC 10y (last Wed),Different values on the same date (stop if nonzero),0,779,
+47,GoC 10y (last Wed),Unparseable dates (stop if nonzero),0,779,
+48,GoC 10y (last Wed),Source values published as missing (.. or F),245,534,..: 245
+49,GoC 10y (last Wed),"Interior calendar gaps (left missing, not filled)",0,534,coverage 1982-06 to 2026-11
+50,Mortgage 5y,Exact duplicate rows removed,0,910,
+51,Mortgage 5y,Different values on the same date (stop if nonzero),0,910,
+52,Mortgage 5y,Unparseable dates (stop if nonzero),0,910,
+53,Mortgage 5y,Source values published as missing (.. or F),0,910,
+54,Mortgage 5y,"Interior calendar gaps (left missing, not filled)",0,910,coverage 1951-01 to 2026-10
+55,AWE Canada,Exact duplicate rows removed,0,309,
+56,AWE Canada,Different values on the same date (stop if nonzero),0,309,
+57,AWE Canada,Unparseable dates (stop if nonzero),0,309,
+58,AWE Canada,Source values published as missing (.. or F),0,309,
+59,AWE Canada,"Interior calendar gaps (left missing, not filled)",0,309,coverage 2001-01 to 2026-09
+60,AWE Alberta,Exact duplicate rows removed,0,309,
+61,AWE Alberta,Different values on the same date (stop if nonzero),0,309,
+62,AWE Alberta,Unparseable dates (stop if nonzero),0,309,
+63,AWE Alberta,Source values published as missing (.. or F),0,309,
+64,AWE Alberta,"Interior calendar gaps (left missing, not filled)",0,309,coverage 2001-01 to 2026-09
+65,AWE Ontario,Exact duplicate rows removed,0,309,
+66,AWE Ontario,Different values on the same date (stop if nonzero),0,309,
+67,AWE Ontario,Unparseable dates (stop if nonzero),0,309,
+68,AWE Ontario,Source values published as missing (.. or F),0,309,
+69,AWE Ontario,"Interior calendar gaps (left missing, not filled)",0,309,coverage 2001-01 to 2026-09
+70,AWE British Columbia,Exact duplicate rows removed,0,309,
+71,AWE British Columbia,Different values on the same date (stop if nonzero),0,309,
+72,AWE British Columbia,Unparseable dates (stop if nonzero),0,309,
+73,AWE British Columbia,Source values published as missing (.. or F),0,309,
+74,AWE British Columbia,"Interior calendar gaps (left missing, not filled)",0,309,coverage 2001-01 to 2026-09
+75,AWE Quebec,Exact duplicate rows removed,0,309,
+76,AWE Quebec,Different values on the same date (stop if nonzero),0,309,
+77,AWE Quebec,Unparseable dates (stop if nonzero),0,309,
+78,AWE Quebec,Source values published as missing (.. or F),0,309,
+79,AWE Quebec,"Interior calendar gaps (left missing, not filled)",0,309,coverage 2001-01 to 2026-09
+80,Teranet,Unparseable dates (stop if nonzero),0,437,
+81,Teranet,Exact duplicate rows removed,0,437,
+82,Teranet,Unexpected non-numeric cells (stop if nonzero),0,26220,
+83,Teranet c11 SA,"Interior calendar gaps (left missing, not filled)",0,333,coverage 1999-02 to 2026-10
+84,Teranet on_toronto SA,"Interior calendar gaps (left missing, not filled)",0,341,coverage 1998-06 to 2026-10
+85,Teranet bc_vancouver SA,"Interior calendar gaps (left missing, not filled)",0,437,coverage 1990-06 to 2026-10
+86,Teranet ab_calgary SA,"Interior calendar gaps (left missing, not filled)",0,334,coverage 1999-01 to 2026-10
+87,Teranet qc_montreal SA,"Interior calendar gaps (left missing, not filled)",0,437,coverage 1990-06 to 2026-10
+88,Teranet c11 NSA,"Interior calendar gaps (left missing, not filled)",0,333,coverage 1999-02 to 2026-10
+89,Teranet on_toronto NSA,"Interior calendar gaps (left missing, not filled)",0,341,coverage 1998-06 to 2026-10
+90,Teranet bc_vancouver NSA,"Interior calendar gaps (left missing, not filled)",0,437,coverage 1990-06 to 2026-10
+91,Teranet ab_calgary NSA,"Interior calendar gaps (left missing, not filled)",0,334,coverage 1999-01 to 2026-10
+92,Teranet qc_montreal NSA,"Interior calendar gaps (left missing, not filled)",0,437,coverage 1990-06 to 2026-10
+93,Teranet c11,"Months in main sample with < 1,000 sales pairs (thin data)",0,287,"min 4,499 pairs"
+94,Teranet,Non-positive index levels (stop if nonzero),0,2185,
+95,CREA,Exact duplicate rows removed,0,2620,
+96,CREA,Different values on the same date (stop if nonzero),0,2620,
+97,CREA AGGREGATE Composite_HPI SA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+98,CREA GREATER_TORONTO Composite_HPI SA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+99,CREA GREATER_VANCOUVER Composite_HPI SA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+100,CREA CALGARY Composite_HPI SA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+101,CREA MONTREAL_CMA Composite_HPI SA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+102,CREA AGGREGATE Apartment_Benchmark SA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+103,CREA GREATER_TORONTO Apartment_Benchmark SA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+104,CREA GREATER_VANCOUVER Apartment_Benchmark SA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+105,CREA CALGARY Apartment_Benchmark SA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+106,CREA MONTREAL_CMA Apartment_Benchmark SA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+107,CREA AGGREGATE Composite_HPI NSA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+108,CREA GREATER_TORONTO Composite_HPI NSA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+109,CREA GREATER_VANCOUVER Composite_HPI NSA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+110,CREA CALGARY Composite_HPI NSA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+111,CREA MONTREAL_CMA Composite_HPI NSA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+112,CREA AGGREGATE Apartment_Benchmark NSA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+113,CREA GREATER_TORONTO Apartment_Benchmark NSA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+114,CREA GREATER_VANCOUVER Apartment_Benchmark NSA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+115,CREA CALGARY Apartment_Benchmark NSA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+116,CREA MONTREAL_CMA Apartment_Benchmark NSA,"Interior calendar gaps (left missing, not filled)",0,262,coverage 2005-01 to 2026-10
+117,XRE monthly,Exact duplicate rows removed,0,289,
+118,XRE monthly,Different values on the same date (stop if nonzero),0,289,
+119,XRE monthly,Unexpected non-numeric returns (stop if nonzero),0,289,
+120,XRE daily NAV,Exact duplicate rows removed,0,6061,
+121,XRE daily NAV,Different values on the same date (stop if nonzero),0,6061,
+122,XRE daily NAV,Days with NAV published as missing (excluded),0,6061,
+123,XRE distributions,Exact duplicate rows removed,0,235,
+124,XRE distributions,Different values on the same date (stop if nonzero),0,235,
+125,XRE monthly,"Inception month (partial month, published as --) dropped",1,288,2002-10
+126,XRE monthly,"Interior calendar gaps (left missing, not filled)",0,288,coverage 2002-11 to 2026-10
+127,XIC monthly,Exact duplicate rows removed,0,309,
+128,XIC monthly,Different values on the same date (stop if nonzero),0,309,
+129,XIC monthly,Unexpected non-numeric returns (stop if nonzero),0,309,
+130,XIC daily NAV,Exact duplicate rows removed,0,6478,
+131,XIC daily NAV,Different values on the same date (stop if nonzero),0,6478,
+132,XIC daily NAV,Days with NAV published as missing (excluded),2,6476,
+133,XIC distributions,Exact duplicate rows removed,0,103,
+134,XIC distributions,Different values on the same date (stop if nonzero),0,103,
+135,XIC monthly,"Inception month (partial month, published as --) dropped",1,308,2001-02
+136,XIC monthly,Missing published return recomputed from NAVs and distributions,1,308,"2026-08: NAV 2026-07-31 to 2026-08-31, distribution 0.000, return 3.0884%"
+137,XIC monthly,"Interior calendar gaps (left missing, not filled)",0,308,coverage 2001-03 to 2026-10
+138,XRB monthly,Exact duplicate rows removed,0,251,
+139,XRB monthly,Different values on the same date (stop if nonzero),0,251,
+140,XRB monthly,Unexpected non-numeric returns (stop if nonzero),0,251,
+141,XRB daily NAV,Exact duplicate rows removed,0,5260,
+142,XRB daily NAV,Different values on the same date (stop if nonzero),0,5260,
+143,XRB daily NAV,Days with NAV published as missing (excluded),0,5260,
+144,XRB distributions,Exact duplicate rows removed,0,45,
+145,XRB distributions,Different values on the same date (stop if nonzero),0,45,
+146,XRB monthly,"Inception month (partial month, published as --) dropped",1,250,2005-12
+147,XRB monthly,"Interior calendar gaps (left missing, not filled)",0,250,coverage 2006-01 to 2026-10
+148,BoC daily yields,Exact duplicate rows removed,0,6480,
+149,BoC daily yields,Different values on the same date (stop if nonzero),0,6480,
+150,BoC GoC 10y daily,"Blank daily values (holidays) excluded, not filled",0,6480,
+151,BoC GoC long daily,"Blank daily values (holidays) excluded, not filled",1,6479,
+152,BoC RRB long daily,"Blank daily values (holidays) excluded, not filled",1,6479,
+153,BoC daily yields,Weekend rows (should be zero),0,6480,
+154,BoC GoC 10y month-end,"Interior calendar gaps (left missing, not filled)",0,311,coverage 2001-01 to 2026-11
+155,BoC GoC long month-end,"Interior calendar gaps (left missing, not filled)",0,311,coverage 2001-01 to 2026-11
+156,BoC RRB long month-end,"Interior calendar gaps (left missing, not filled)",0,311,coverage 2001-01 to 2026-11
+157,BoC daily yields,Days in the unfinished month (Dec 2026) excluded,1,6479,
+158,BCPI,Exact duplicate rows removed,0,658,
+159,BCPI,Different values on the same date (stop if nonzero),0,658,
+160,BCPI energy,"Interior calendar gaps (left missing, not filled)",0,658,coverage 1972-01 to 2026-10
+161,BCPI total,"Interior calendar gaps (left missing, not filled)",0,658,coverage 1972-01 to 2026-10
+162,AQR Canada factors,Exact duplicate rows removed,0,441,
+163,AQR Canada factors,Different values on the same date (stop if nonzero),0,441,
+164,AQR SMB,"Interior calendar gaps (left missing, not filled)",0,441,coverage 1990-01 to 2026-09
+165,AQR HML,"Interior calendar gaps (left missing, not filled)",0,441,coverage 1990-01 to 2026-09
+166,AQR Canada factors,Already decimal long-short returns; no unit change,0,441,USD-denominated; long-short so currency largely cancels. MKT not used (XIC is the CAD market factor)
+167,SFS,Exact duplicate rows removed,0,8400,
+168,SFS,Different values on the same date (stop if nonzero),0,8400,
+169,SFS,"Cells suppressed as too unreliable (F), all provincial; kept missing",284,8116,Canada-level suppressed cells: 0
+170,SFS,"Cells flagged E (use with caution), kept and disclosed",1353,8400,
+171,CMHC 2-bed rent GREATER_TORONTO,Exact duplicate rows removed,0,39,
+172,CMHC 2-bed rent GREATER_TORONTO,Different values on the same date (stop if nonzero),0,39,
+173,CMHC 2-bed rent GREATER_TORONTO,Unparseable dates (stop if nonzero),0,39,
+174,CMHC 2-bed rent GREATER_TORONTO,Source values published as missing (.. or F),5,34,..: 5
+175,CMHC 2-bed rent GREATER_TORONTO,"Interior calendar gaps (left missing, not filled)",0,34,coverage 1992 to 2025
+176,CMHC 2-bed rent GREATER_VANCOUVER,Exact duplicate rows removed,0,39,
+177,CMHC 2-bed rent GREATER_VANCOUVER,Different values on the same date (stop if nonzero),0,39,
+178,CMHC 2-bed rent GREATER_VANCOUVER,Unparseable dates (stop if nonzero),0,39,
+179,CMHC 2-bed rent GREATER_VANCOUVER,Source values published as missing (.. or F),5,34,..: 5
+180,CMHC 2-bed rent GREATER_VANCOUVER,"Interior calendar gaps (left missing, not filled)",0,34,coverage 1992 to 2025
+181,CMHC 2-bed rent CALGARY,Exact duplicate rows removed,0,39,
+182,CMHC 2-bed rent CALGARY,Different values on the same date (stop if nonzero),0,39,
+183,CMHC 2-bed rent CALGARY,Unparseable dates (stop if nonzero),0,39,
+184,CMHC 2-bed rent CALGARY,Source values published as missing (.. or F),5,34,..: 5
+185,CMHC 2-bed rent CALGARY,"Interior calendar gaps (left missing, not filled)",0,34,coverage 1992 to 2025
+186,CMHC 2-bed rent MONTREAL_CMA,Exact duplicate rows removed,0,39,
+187,CMHC 2-bed rent MONTREAL_CMA,Different values on the same date (stop if nonzero),0,39,
+188,CMHC 2-bed rent MONTREAL_CMA,Unparseable dates (stop if nonzero),0,39,
+189,CMHC 2-bed rent MONTREAL_CMA,Source values published as missing (.. or F),5,34,..: 5
+190,CMHC 2-bed rent MONTREAL_CMA,"Interior calendar gaps (left missing, not filled)",0,34,coverage 1992 to 2025
+191,Panel,Monthly calendar built; returns only between consecutive months,0,443,1990-01 to 2026-11
+192,Rental yield,October survey applied to the following Nov-Oct (annual-to-monthly step),252,21,net = 65% of gross; available from Nov 2005
+193,Main sample,"Months with all core series (house, REIT, TSX, CPI, T-bill, yield, SMB, HML)",0,287,2002-11 to 2026-09
+194,house_ter,Monthly values beyond 4 SD flagged and retained,0,287,
+195,house_crea,Monthly values beyond 4 SD flagged and retained,1,260,
+196,reit,Monthly values beyond 4 SD flagged and retained,2,287,
+197,tsx,Monthly values beyond 4 SD flagged and retained,3,287,
+198,rrb,Monthly values beyond 4 SD flagged and retained,0,249,
+199,infl,Monthly values beyond 4 SD flagged and retained,1,287,
+200,infl_trim,Monthly values beyond 4 SD flagged and retained,1,287,
+201,dy10,Monthly values beyond 4 SD flagged and retained,0,287,
+202,smb,Monthly values beyond 4 SD flagged and retained,1,287,
+203,hml,Monthly values beyond 4 SD flagged and retained,1,287,
+204,wage_canada,Monthly values beyond 4 SD flagged and retained,1,287,
+205,All return series,Observations winsorized or deleted in main analysis,0,287,Crisis months retained; 1/99 winsorizing tested in Section 10

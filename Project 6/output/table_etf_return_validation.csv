@@ -1,0 +1,11 @@
+,XRE,XIC,XRB
+months compared,288.0,307.0,250.0
+no distribution: months,61.0,204.0,209.0
+no distribution: median |gap| bp,0.0,0.0,0.0
+no distribution: max |gap| bp,0.0,0.0,0.29
+"distribution, Jan-Nov: months",203.0,78.0,21.0
+"distribution, Jan-Nov: median |gap| bp",0.39,0.52,0.87
+"distribution, Jan-Nov: max |gap| bp",7.76,3.2,152.76
+December (incl. year-end reinvested): months,24.0,25.0,20.0
+December (incl. year-end reinvested): median |gap| bp,1.16,4.89,166.72
+December (incl. year-end reinvested): max |gap| bp,410.06,574.52,716.23

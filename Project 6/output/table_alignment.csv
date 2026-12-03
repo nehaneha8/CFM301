@@ -1,0 +1,17 @@
+,description,first month,last month,main-sample months available,main-sample months missing
+house_ter,Teranet national SA (price only),1999-03,2026-10,287,0
+house_ter_total,Teranet + net rental income,2005-11,2026-10,251,36
+house_crea,CREA national SA,2005-02,2026-10,260,27
+reit,REITs (XRE total return),2002-11,2026-10,287,0
+tsx,S&P/TSX (XIC total return),2001-03,2026-10,287,0
+rrb,Real Return Bonds (XRB total return),2006-01,2026-10,249,38
+infl,CPI SA inflation,1992-02,2026-10,287,0
+infl_trim,CPI-trim inflation,1990-02,2026-10,287,0
+rf,3-month T-bill (risk-free),1990-01,2026-11,287,0
+dy10,Change in 10-year GoC yield,2001-02,2026-11,287,0
+breakeven,Break-even inflation (long),2001-01,2026-11,287,0
+smb,AQR Canada SMB,1990-01,2026-09,287,0
+hml,AQR Canada HML,1990-01,2026-09,287,0
+wage_canada,Average weekly earnings growth,2001-02,2026-09,287,0
+mortgage5,5-year mortgage rate,1990-01,2026-10,287,0
+energy,BCPI energy,1990-02,2026-10,287,0

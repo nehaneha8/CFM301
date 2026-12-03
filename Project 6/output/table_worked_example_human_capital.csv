@@ -1,0 +1,15 @@
+,"A: public servant, renter","B: public servant, Toronto homeowner","C: Alberta energy worker, Calgary homeowner"
+savings $,60000.0,60000.0,60000.0
+human capital $,1826414.0,1826414.0,1826414.0
+house $,0.0,916400.0,566300.0
+mortgage $,0.0,824760.0,509670.0
+total wealth $,1886414.0,1978054.0,1943044.0
+stock target (50%) $,943207.0,989027.0,971522.0
+stock already held via job $,0.0,0.0,1826414.0
+stock already held via house $,0.0,99278.0,61350.0
+stocks to buy with savings $,60000.0,60000.0,0.0
+share of savings in stocks %,100.0,100.0,0.0
+house value / total wealth %,0.0,46.0,29.0
+home equity (10% down) $,0.0,91640.0,56630.0
+loss if local prices fall 10% $,0.0,91640.0,56630.0
+that loss as % of savings + home equity,0.0,60.0,49.0
