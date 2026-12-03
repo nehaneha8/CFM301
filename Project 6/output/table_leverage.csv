@@ -1,0 +1,8 @@
+,leverage (x),mean % p.a.,volatility % p.a.,Sharpe ratio,worst 12-month return %,months
+"House, reported price index (unlevered)",1.0,5.1,2.76,1.16,-8.26,251.0
+"House, unsmoothed + rent (unlevered)",1.0,8.03,4.73,1.31,-7.38,251.0
+"Homeowner equity, Minimum down (6.2%)",16.25,58.17,77.75,0.72,-93.64,251.0
+"Homeowner equity, 10% down",10.0,37.62,47.82,0.75,-77.0,251.0
+"Homeowner equity, 20% down (uninsured)",5.0,21.18,23.88,0.81,-47.51,251.0
+"Homeowner equity, 35% down",2.86,14.14,13.62,0.9,-28.21,251.0
+REIT ETF (XRE),,7.58,15.82,0.37,-39.64,251.0

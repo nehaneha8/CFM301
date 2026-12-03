@@ -1,0 +1,10 @@
+,months,corr. with inflation (monthly),p-value (monthly),hedge beta,hedge beta t,corr. with inflation (annual),p-value (annual),years,mean return % p.a.,mean real return % p.a.,real return t,% of years beating inflation,"real return 2021-23, cumulative %"
+"House prices, Teranet (price only)",249.0,0.074,0.244,0.213,0.928,0.01,0.966,20.0,5.045,2.855,2.681,80.0,4.609
+House prices + net rental income,249.0,0.069,0.275,0.2,0.883,-0.012,0.961,20.0,8.019,5.822,5.415,90.0,13.375
+"House prices, CREA (price only)",249.0,0.089,0.162,0.307,0.872,-0.048,0.842,20.0,4.62,2.429,1.587,65.0,1.864
+REITs (XRE),249.0,0.142,0.025,2.315,1.177,-0.003,0.991,20.0,7.065,4.851,1.251,60.0,-1.842
+Canadian stocks (XIC),249.0,0.204,0.001,2.783,2.277,0.042,0.862,20.0,9.194,6.972,2.227,75.0,14.25
+Real Return Bonds (XRB),249.0,-0.037,0.562,-0.325,-0.46,-0.399,0.081,20.0,3.02,0.838,0.485,50.0,-23.636
+T-bills (cash),249.0,0.0,0.995,0.0,0.006,0.128,0.592,20.0,1.742,-0.44,-1.203,30.0,-7.022
+Energy commodities (BCPI spot),249.0,0.401,0.0,15.999,6.43,0.313,0.18,20.0,6.731,4.391,0.535,55.0,30.531
+Inflation (CPI SA),,,,,,,,,2.193,,,,15.09

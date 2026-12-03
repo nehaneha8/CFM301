@@ -1,0 +1,14 @@
+,N,corr. with inflation,p,mean real return % p.a.,rho,vol reported %,vol unsmoothed %,Sharpe reported,Sharpe unsmoothed,corr. unsmoothed with TSX,beta TSX,t TSX,beta dy10,t dy10,alpha % p.a.,t alpha,R2,"hedge? (corr>0, p<5%)",beats inflation?,smoothing makes it look too attractive?,factor bundle? (TSX or rate beta significant),alpha beyond factors? (|t|>1.96)
+"Baseline (Teranet SA, CPI SA, monthly, 2002-26)",287.0,0.053,0.375,3.266,0.506,2.641,4.616,1.308,0.758,0.047,0.019,0.996,0.006,1.628,3.406,3.062,0.011,no,yes,yes,no,yes
+Sub-period: Nov 2002 - Dec 2008,74.0,0.084,0.479,5.371,0.182,2.41,2.921,1.8,1.439,0.209,0.04,1.804,0.001,0.166,3.952,3.876,0.04,no,yes,yes,no,yes
+Sub-period: Jan 2009 - Sep 2026,213.0,0.05,0.468,2.534,0.569,2.698,5.083,1.173,0.686,0.027,0.017,0.706,0.009,2.155,3.331,2.35,0.018,no,yes,yes,yes,yes
+Sub-period: 2021-2023 inflation surge,36.0,0.269,0.113,1.575,0.795,4.022,12.284,0.921,0.136,0.03,0.232,1.955,0.049,3.502,-4.027,-0.531,0.146,no,yes,yes,yes,no
+Index: CREA national SA (2005-26),260.0,0.087,0.163,2.575,0.866,3.276,12.266,0.872,0.229,0.149,0.142,2.719,-0.002,-0.114,1.678,0.595,0.023,no,yes,yes,yes,no
+Index: Teranet Toronto SA,287.0,0.022,0.713,3.204,0.313,4.151,5.746,0.822,0.599,0.041,0.022,0.685,-0.002,-0.379,3.297,2.131,0.003,no,yes,yes,no,yes
+Index: Teranet Calgary SA,287.0,0.031,0.603,2.605,-0.077,6.383,5.92,0.462,0.497,-0.007,-0.005,-0.184,0.004,1.075,2.974,2.052,0.003,no,yes,no,no,yes
+Frequency: quarterly,96.0,0.197,0.055,3.288,0.469,3.782,6.323,0.912,0.549,0.153,0.05,0.803,0.017,2.21,3.154,2.101,0.069,no,yes,yes,yes,yes
+Inflation: CPI-trim (core),287.0,0.066,0.264,3.276,0.506,2.641,4.616,1.308,0.758,0.047,0.019,0.996,0.006,1.628,3.406,3.062,0.011,no,yes,yes,no,yes
+Seasonality: Teranet NSA with CPI NSA,287.0,0.224,0.0,3.304,0.538,3.567,6.535,0.995,0.534,0.058,0.032,0.984,0.01,1.824,3.279,2.32,0.015,yes,yes,yes,no,yes
+Unsmoothing: rho = 0.25,287.0,0.053,0.375,3.266,0.25,2.641,3.174,1.308,1.094,0.053,0.015,1.011,0.005,1.773,3.452,3.282,0.014,no,yes,no,no,yes
+Unsmoothing: rho = 0.75,287.0,0.053,0.375,3.266,0.75,2.641,9.488,1.308,0.367,0.038,0.03,0.808,0.009,1.31,3.272,2.292,0.006,no,yes,yes,no,yes
+Winsorized at 1% / 99%,287.0,0.048,0.42,3.241,0.509,2.578,4.527,1.333,0.77,0.025,0.013,0.596,0.006,1.658,3.437,3.078,0.009,no,yes,yes,no,yes

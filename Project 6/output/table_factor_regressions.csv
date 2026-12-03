@@ -1,0 +1,7 @@
+series,model,beta tsx_ex,t tsx_ex,beta dy10,t dy10,beta smb,t smb,beta hml,t hml,alpha % p.a.,t(alpha),tracking error % p.a.,information ratio,R2,months
+REITs (XRE),TSX + rates,0.821,9.944,-0.039,-3.186,,,,,-0.795,-0.305,10.901,-0.073,0.501,287
+REITs (XRE),TSX + rates + size + value,0.779,12.215,-0.052,-4.602,0.078,0.876,0.28,4.377,-2.435,-0.952,10.259,-0.237,0.558,287
+"Teranet, unsmoothed",TSX + rates,0.02,1.036,0.006,1.639,,,,,3.419,3.08,4.643,0.736,0.011,287
+"Teranet, unsmoothed",TSX + rates + size + value,0.016,0.753,0.005,1.406,0.016,0.557,0.017,0.767,3.327,3.04,4.635,0.718,0.014,287
+"Teranet, reported",TSX + rates,0.013,0.963,0.004,1.793,,,,,3.478,3.368,2.716,1.281,0.016,287
+"Teranet, reported",TSX + rates + size + value,0.008,0.541,0.003,1.299,0.016,0.807,0.028,2.026,3.32,3.3,2.688,1.235,0.036,287
