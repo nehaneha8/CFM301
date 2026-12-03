@@ -1,0 +1,17 @@
+# Needed to reproduce every table and figure from data/ (offline):
+numpy==2.4.6
+pandas==2.2.3
+scipy==1.17.1
+statsmodels==0.15.0
+matplotlib==3.11.2
+requests==2.34.2        # imported by fetch_public.py (no request is made when data/raw is populated)
+# To execute the notebook:
+ipython==9.8.0
+ipykernel==7.4.0
+nbformat==5.11.1
+nbclient==0.11.0
+nbconvert==7.17.2
+
+# Optional - only to rebuild data/raw from the original downloads / refresh public series:
+# openpyxl==3.1.5       # 00_prepare_raw.py (reads the CREA workbooks)
+# yfinance==1.8.0       # fetch_public.py --refresh (ETF prices)

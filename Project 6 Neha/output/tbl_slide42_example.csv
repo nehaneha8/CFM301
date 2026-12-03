@@ -1,0 +1,5 @@
+scenario,price,down_payment_share,cash_invested,loan_before_premium,premium_rate,premium_added_to_loan,debt,leverage_price_over_cash,equity_on_day_one,return_on_cash_price_+5%,equity_after_price_+5%,return_on_cash_price_-10%,equity_after_price_-10%
+"Slide 42 as shown (no interest, no premium)",800000,0.1,80000.0,720000.0,0.0,0.0,720000.0,10.0,80000.0,0.5,120000.0,-1.0,0.0
+"10% down, premium added to loan, 25-year amortization",800000,0.1,80000.0,720000.0,0.031,22320.0,742320.0,10.0,57680.0,0.221,97680.0,-1.279,-22320.0
+"10% down, premium added to loan, 30-year amortization",800000,0.1,80000.0,720000.0,0.033,23760.0,743760.0,10.0,56240.0,0.203,96240.0,-1.297,-23760.0
+"Minimum down payment (6.875%), 30-year amortization",800000,0.06875,55000.00000000001,745000.0,0.042,31290.000000000004,776290.0,14.545454545454543,23710.0,0.1583636363636363,63710.0,-2.023454545454545,-56290.0

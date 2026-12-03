@@ -1,0 +1,82 @@
+{
+  "boc:BD.CDN.10YR.DQ.YLD": {
+    "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.10YR.DQ.YLD/json",
+    "name": "gb10y",
+    "label": "Benchmark bond yield, 10-year",
+    "retrieved_utc": "2026-12-03 05:44"
+  },
+  "boc:BD.CDN.LONG.DQ.YLD": {
+    "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.LONG.DQ.YLD/json",
+    "name": "gblong",
+    "label": "Benchmark bond yield, long-term",
+    "retrieved_utc": "2026-12-03 05:44"
+  },
+  "boc:BD.CDN.5YR.DQ.YLD": {
+    "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.5YR.DQ.YLD/json",
+    "name": "gb5y",
+    "label": "Benchmark bond yield, 5-year",
+    "retrieved_utc": "2026-12-03 05:44"
+  },
+  "boc:BD.CDN.RRB.DQ.YLD": {
+    "url": "https://www.bankofcanada.ca/valet/observations/BD.CDN.RRB.DQ.YLD/json",
+    "name": "rrb_real",
+    "label": "Real Return Bonds yield, long-term",
+    "retrieved_utc": "2026-12-03 05:44"
+  },
+  "boc:TB.CDN.90D.MID": {
+    "url": "https://www.bankofcanada.ca/valet/observations/TB.CDN.90D.MID/json",
+    "name": "tbill3m",
+    "label": "Treasury bills, 3-month",
+    "retrieved_utc": "2026-12-03 05:44"
+  },
+  "boc:V80691335": {
+    "url": "https://www.bankofcanada.ca/valet/observations/V80691335/json",
+    "name": "mortgage5y",
+    "label": "Conventional mortgage, 5-year",
+    "retrieved_utc": "2026-12-03 05:44"
+  },
+  "statcan:18100004": {
+    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000401",
+    "title": "Consumer Price Index, monthly, not seasonally adjusted",
+    "note": "CPI, monthly, not seasonally adjusted (2002=100)",
+    "retrieved_utc": "2026-12-03 05:44"
+  },
+  "statcan:18100006": {
+    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810000601",
+    "title": "Consumer Price Index, monthly, seasonally adjusted",
+    "note": "CPI, monthly, seasonally adjusted (2002=100)",
+    "retrieved_utc": "2026-12-03 05:44"
+  },
+  "statcan:18100256": {
+    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1810025601",
+    "title": "Consumer Price Index (CPI) statistics, measures of core inflation and other related statistics - Bank of Canada definitions",
+    "note": "CPI-trim and CPI-median, Bank of Canada core inflation measures",
+    "retrieved_utc": "2026-12-03 05:44"
+  },
+  "statcan:14100223": {
+    "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410022301",
+    "title": "Employment and average weekly earnings (including overtime) for all employees by province and territory, monthly, seasonally adjusted",
+    "note": "Employment and average weekly earnings incl. overtime, by province, monthly, seasonally adjusted",
+    "retrieved_utc": "2026-12-03 05:44"
+  },
+  "yahoo:XIC.TO": {
+    "url": "https://finance.yahoo.com/quote/XIC.TO/history",
+    "note": "Close = split-adjusted price; Dividends = cash distributions on the ex-date. TOTAL return is built as (close + dividends) / prior close; Yahoo Adj Close is kept in the file but NOT used (it omits the 29-Dec-2003 and 29-Dec-2004 distributions)",
+    "retrieved_utc": "2026-12-03 05:44"
+  },
+  "yahoo:XRE.TO": {
+    "url": "https://finance.yahoo.com/quote/XRE.TO/history",
+    "note": "Close = split-adjusted price; Dividends = cash distributions on the ex-date. TOTAL return is built as (close + dividends) / prior close; Yahoo Adj Close is kept in the file but NOT used (it omits the 29-Dec-2003 and 29-Dec-2004 distributions)",
+    "retrieved_utc": "2026-12-03 05:44"
+  },
+  "yahoo:XCS.TO": {
+    "url": "https://finance.yahoo.com/quote/XCS.TO/history",
+    "note": "Close = split-adjusted price; Dividends = cash distributions on the ex-date. TOTAL return is built as (close + dividends) / prior close; Yahoo Adj Close is kept in the file but NOT used (it omits the 29-Dec-2003 and 29-Dec-2004 distributions)",
+    "retrieved_utc": "2026-12-03 05:44"
+  },
+  "fred:DCOILWTICO": {
+    "url": "https://fred.stlouisfed.org/series/DCOILWTICO",
+    "note": "WTI spot price, US$/barrel, daily",
+    "retrieved_utc": "2026-12-03 05:44"
+  }
+}

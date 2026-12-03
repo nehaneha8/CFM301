@@ -1,0 +1,22 @@
+scenario,C1 house is NOT an inflation hedge (corr n.s.),C2 house beats inflation,C3 unsmoothed Sharpe below reported,C4 unsmoothed house equity beta n.s. (|t|<2),C5 REIT has no significant alpha (|t|<2),conclusions_changed_vs_base
+"Base case: Teranet SA, 2002-11..2026-10, monthly, headline SA CPI, rho = own AR(1)",True,True,True,True,True,0
+Sample period: Pre-2008: 2002-11..2007-12,True,True,False,True,True,1
+Sample period: Post-2008: 2008-01..2026-10,True,True,True,True,True,0
+Sample period: Inflation surge: 2021-01..2023-12,True,False,True,True,True,1
+Sample period: Rate hikes and after: 2022-03..2026-10,False,False,False,True,False,4
+"Real-estate index: CREA MLS HPI composite (SA), 2005-02..",True,True,True,False,True,1
+Real-estate index: Teranet smoothed (SA) = what was published to Aug-2022,False,True,True,True,True,1
+Real-estate index: Teranet NSA with NSA headline CPI,False,True,True,True,True,1
+Real-estate index: Teranet Toronto (SA) instead of national,True,True,True,True,True,0
+Real-estate index: Teranet Vancouver (SA) instead of national,True,True,True,True,True,0
+Real-estate index: Teranet Calgary (SA) instead of national,True,False,False,True,True,2
+Real-estate index: Teranet Montreal (SA) instead of national,False,True,False,True,True,2
+Real-estate index: REIT leg = REIT index built from stocks (VW) instead of XRE,True,True,True,True,True,0
+Frequency: Quarterly (calendar quarters),False,True,True,True,True,1
+Frequency: Annual (calendar years),True,True,True,True,True,0
+Inflation measure: Core CPI excl. food & energy (SA),True,True,True,True,True,0
+Inflation measure: CPI-trim,True,True,True,True,True,0
+Inflation measure: CPI-median,True,True,True,True,True,0
+Unsmoothing rho: rho fixed at 0.3,True,True,True,True,True,0
+Unsmoothing rho: rho fixed at 0.7,True,True,True,True,True,0
+Unsmoothing rho: rho fixed at 0.86,True,True,True,True,True,0

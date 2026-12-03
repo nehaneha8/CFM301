@@ -1,0 +1,7 @@
+# Large WRDS/Statistics Canada source downloads (not part of the submission; see README)
+data_raw/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store

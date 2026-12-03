@@ -1,0 +1,77 @@
+dataset,step,n_before,n_affected,n_after,note
+Compustat index daily (S&P/TSX),"duplicate (gvkeyx, date) rows dropped",13061,0,13061,
+Compustat index daily (S&P/TSX),missing price dropped,13061,0,13061,
+Compustat index daily (S&P/TSX),non-positive price dropped,13061,0,13061,
+Compustat index daily (S&P/TSX),"dividend fields populated (dvpsxd, prccddiv, prccddivn)",13061,0,13061,all blank -> index is PRICE-ONLY; total return built from XIC.TO / XRE.TO close + dividends
+Compustat index daily (S&P/TSX),"tsx_px_idx: daily |return|>20% flagged (kept, genuine moves)",7012,0,7012,
+Compustat index daily (S&P/TSX),tsx_px_idx: daily/weekly -> month-end (last obs),7012,6676,336,
+Compustat index daily (S&P/TSX),"reit_px_idx: daily |return|>20% flagged (kept, genuine moves)",6049,0,6049,
+Compustat index daily (S&P/TSX),reit_px_idx: daily/weekly -> month-end (last obs),6049,5758,291,
+"Yahoo ETFs (XIC.TO, XRE.TO, XCS.TO)","duplicate (ticker, date) rows dropped",17435,0,17435,
+"Yahoo ETFs (XIC.TO, XRE.TO, XCS.TO)",missing close / adjusted close dropped,17435,0,17435,
+"Yahoo ETFs (XIC.TO, XRE.TO, XCS.TO)",non-positive close dropped,17435,0,17435,
+"Yahoo ETFs (XIC.TO, XRE.TO, XCS.TO)",missing dividend field set to 0,17435,0,17435,
+"Yahoo ETFs (XIC.TO, XRE.TO, XCS.TO)",tsx_tr_idx: daily |return|>20% flagged (kept),6474,0,6474,
+"Yahoo ETFs (XIC.TO, XRE.TO, XCS.TO)",tsx_tr_idx: daily/weekly -> month-end (last obs),6474,6163,311,
+"Yahoo ETFs (XIC.TO, XRE.TO, XCS.TO)",tsx_tr_idx: months where Yahoo adjusted close differs from price+dividends by more than 0.3%,310,2,310,"months: 2003-12, 2004-12 (price+dividends reconstruction is used)"
+"Yahoo ETFs (XIC.TO, XRE.TO, XCS.TO)",reit_tr_idx: daily |return|>20% flagged (kept),6057,0,6057,
+"Yahoo ETFs (XIC.TO, XRE.TO, XCS.TO)",reit_tr_idx: daily/weekly -> month-end (last obs),6057,5766,291,
+"Yahoo ETFs (XIC.TO, XRE.TO, XCS.TO)",reit_tr_idx: months where Yahoo adjusted close differs from price+dividends by more than 0.3%,290,2,290,"months: 2003-12, 2004-12 (price+dividends reconstruction is used)"
+"Yahoo ETFs (XIC.TO, XRE.TO, XCS.TO)",small_tr_idx: daily |return|>20% flagged (kept),4904,0,4904,
+"Yahoo ETFs (XIC.TO, XRE.TO, XCS.TO)",small_tr_idx: daily/weekly -> month-end (last obs),4904,4668,236,
+"Yahoo ETFs (XIC.TO, XRE.TO, XCS.TO)",small_tr_idx: months where Yahoo adjusted close differs from price+dividends by more than 0.3%,235,0,235,months: none (price+dividends reconstruction is used)
+Bank of Canada Valet,"duplicate (series, date) rows dropped",35105,0,35105,
+Bank of Canada Valet,missing values dropped,35105,0,35105,
+Bank of Canada Valet,gb10y: daily/weekly -> month-end (last obs),6480,6168,312,
+Bank of Canada Valet,gb5y: daily/weekly -> month-end (last obs),6479,6167,312,
+Bank of Canada Valet,gblong: daily/weekly -> month-end (last obs),6479,6167,312,
+Bank of Canada Valet,mortgage5y: daily/weekly -> month-end (last obs),2710,2086,624,
+Bank of Canada Valet,rrb_real: daily/weekly -> month-end (last obs),6479,6167,312,
+Bank of Canada Valet,tbill3m: daily/weekly -> month-end (last obs),6478,6166,312,
+"Statistics Canada (CPI, earnings)","duplicate (series, month) rows dropped",5124,0,5124,
+"Statistics Canada (CPI, earnings)",missing values dropped,5124,0,5124,
+"Statistics Canada (CPI, earnings)",series pivoted to common month-end index,5124,0,1354,earnings end 2026-09 (Oct not yet published); CPI end 2026-10
+FRED WTI,missing (holiday) days dropped,10674,1118,9556,
+FRED WTI,non-positive price (Apr-2020 negative WTI) dropped from daily series,9556,1,9555,"month-end value used, so the negative print does not enter"
+FRED WTI,wti_usd: daily/weekly -> month-end (last obs),9555,9063,492,
+Teranet-National Bank HPI,non-date rows dropped (header remnants / footers),437,0,437,
+Teranet-National Bank HPI,duplicate months dropped,437,0,437,
+Teranet-National Bank HPI,non-positive index values set to missing,18557,1,18556,"one 0.00 in Quebec City smoothed SA, 1990 (outside the sample)"
+Teranet-National Bank HPI,calendar months missing between first and last date,437,0,437,
+Teranet-National Bank HPI,composite-11 months with a value (1999-02 onwards; earlier months do not exist),437,104,333,
+Teranet-National Bank HPI,city-series monthly |log change|>10% flagged (kept; all but 3 pre-date the sample),18508,11,18497,index-level series are NOT winsorised: moves are genuine and winsorising an index distorts compounding / autocorrelation
+Teranet-National Bank HPI,composite-11 SA: |monthly log change|>10%,332,0,332,
+CREA MLS HPI (Nov-2026 vintage),duplicate rows dropped,3792,0,3792,
+CREA MLS HPI (Nov-2026 vintage),rows with missing HPI / benchmark price,3792,0,3792,
+CREA MLS HPI (Nov-2026 vintage),check: published quarterly NSA composite vs mean of 3 monthly NSA values (|diff|>0.5 index pts),87,13,87,"published quarterly series = quarterly AVERAGE of the monthly HPI (mean |diff| 0.25, max 2.80); the quarterly sensitivity here uses end-of-quarter levels instead"
+Compustat REIT securities (CAD),rows loaded (CAD-quoted SIC 6798 rows; USD rows removed in step 0),287912,0,287912,"103 securities, 86 issuers; exchg [np.int64(7), np.int64(9)]"
+Compustat REIT securities (CAD),"duplicate (gvkey, iid, date) rows dropped",287912,0,287912,
+Compustat REIT securities (CAD),missing price / adjustment factor dropped,287912,0,287912,
+Compustat REIT securities (CAD),missing total-return factor (trfd) dropped,287912,20,287892,"all REE.IR in 1999, no later effect"
+Compustat REIT securities (CAD),non-positive price dropped,287892,0,287892,
+Compustat REIT securities (CAD),warrants / preferreds / debentures dropped,287892,27993,259899,86 issuers remain
+Compustat REIT securities (CAD),non-REIT operating companies in SIC 6798 dropped,259899,14844,245055,CPII INC; GAZIT AMERICA INC; HUNTINGDON CAPITAL CORP; RFA FINANCIAL INC; ROSE CORP; ROYAL HOST INC; STARLIGHT US MULTIFAMILY N.5; TRIZEC PROPERTIES INC
+Compustat REIT securities (CAD),secondary share lines dropped (keep line with most history per issuer),245055,1982,243073,78 issuers kept
+Compustat REIT securities (CAD),daily -> month-end security-months,243073,231355,11718,
+Compustat REIT securities (CAD),partial final month (after 2026-11) dropped BEFORE winsorising,11718,33,11685,
+Compustat REIT securities (CAD),security-months without a consecutive prior month-end (first month / gaps),11685,91,11594,
+Compustat REIT securities (CAD),prior month-end price < C$1 dropped (illiquid / pre-listing quotes),11594,829,10765,
+Compustat REIT securities (CAD),monthly |raw return| > 100% flagged before winsorising,10765,0,10765,
+Compustat REIT securities (CAD),winsorised at 1%/99% (pooled; cut-offs -0.200 / 0.214),10765,216,10549,
+Compustat REIT securities (CAD),months with >=3 REITs (index constructible),334,0,334,value-weights use prior month-end price x shares (cshoc); missing cshoc -> excluded from VW only
+Compustat REIT securities (CAD),issuers: total / still trading at 2026-11 (survivors),78,0,78,78 / 33
+Survey of Financial Security (11-10-0016-01),duplicate rows dropped,6300,0,6300,
+Survey of Financial Security (11-10-0016-01),overlapping aggregate age group 'Under 65 years' dropped,6300,900,5400,double counts the other groups
+Survey of Financial Security (11-10-0016-01),missing values kept as NaN (STATUS 'F' too unreliable / '..' n.a.),5400,72,5328,all in bonds and 2005 TFSA; none in housing rows
+Survey of Financial Security (11-10-0016-01),"housing rows with missing value (principal residence, mortgage)",300,0,300,
+Alignment,XIC.TO total return: first / last month,310,0,310,2001-02 to 2026-11
+Alignment,XRE.TO total return: first / last month,290,0,290,2002-10 to 2026-11
+Alignment,GoC 10-year yield: first / last month,311,0,311,2001-01 to 2026-11
+Alignment,RRB real yield: first / last month,311,0,311,2001-01 to 2026-11
+Alignment,CPI all-items SA: first / last month,334,0,334,1999-01 to 2026-10
+Alignment,"Avg weekly earnings, Canada: first / last month",309,0,309,2001-01 to 2026-09
+Alignment,Teranet composite-11 SA: first / last month,333,0,333,1999-02 to 2026-10
+Alignment,CREA MLS HPI composite SA: first / last month,262,0,262,2005-01 to 2026-10
+Alignment,Constructed REIT index (VW): first / last month,334,0,334,1999-02 to 2026-11
+Alignment,common month-ends: Teranet + XRE + XIC + CPI + yields,289,0,289,2002-10 to 2026-10
+Alignment,common month-ends incl. CREA MLS HPI,262,0,262,2005-01 to 2026-10
