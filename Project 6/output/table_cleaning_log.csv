@@ -205,3 +205,17 @@
 203,hml,Monthly values beyond 4 SD flagged and retained,1,287,
 204,wage_canada,Monthly values beyond 4 SD flagged and retained,1,287,
 205,All return series,Observations winsorized or deleted in main analysis,0,287,Crisis months retained; 1/99 winsorizing tested in Section 10
+206,Compustat REIT securities,"Rows loaded (SIC 6798, quoted in CAD)",0,287912,"103 securities, 86 issuers"
+207,Compustat REIT securities,Different values on the same date (stop if nonzero),0,287912,
+208,Compustat REIT securities,"Missing price, adjustment factor or total-return factor (dropped)",20,287892,
+209,Compustat REIT securities,Non-positive price (stop if nonzero),0,287892,
+210,Compustat REIT securities,"Warrants, preferred shares and debentures dropped",27993,259899,
+211,Compustat REIT securities,Non-REIT operating companies in SIC 6798 dropped,14844,245055,CPII INC; GAZIT AMERICA INC; HUNTINGDON CAPITAL CORP; RFA FINANCIAL INC; ROSE CORP; ROYAL HOST INC; STARLIGHT US MULTIFAMILY N.5; TRIZEC PROPERTIES INC
+212,Compustat REIT securities,Secondary share lines dropped (longest history kept per issuer),1982,243073,78 issuers
+213,Compustat REIT securities,Daily rows collapsed to month-end security-months,231355,11718,
+214,Compustat REIT securities,Security-months in the unfinished month (2026-12) dropped before winsorizing,33,11685,
+215,Compustat REIT securities,"Security-months without a consecutive prior month-end (first month or gap), dropped",91,11594,
+216,Compustat REIT securities,"Prior month-end price below C$1 (illiquid or pre-listing quote), dropped",829,10765,
+217,Compustat REIT securities,Monthly |return| above 100% flagged,0,10765,
+218,Compustat REIT securities,Single-security monthly returns winsorized at 1%/99% (cut-offs -0.200 / 0.214),216,10765,
+219,Compustat REIT securities,Months with at least 3 REITs (index constructible),0,334,"1999-02 to 2026-11; 78 issuers, 33 survivors"

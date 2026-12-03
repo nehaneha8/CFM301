@@ -1,0 +1,6 @@
+,months,mean % p.a.,volatility % p.a.,corr. with XRE
+"REIT stocks, value-weighted, all",287.0,10.431,13.802,0.984
+"REIT stocks, value-weighted, survivors only",287.0,10.169,14.204,0.978
+"REIT stocks, equal-weighted, all",287.0,11.292,13.248,0.933
+"REIT stocks, equal-weighted, survivors only",287.0,11.487,13.54,0.932
+XRE ETF (total return),287.0,8.577,15.394,1.0

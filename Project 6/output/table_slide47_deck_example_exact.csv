@@ -1,0 +1,4 @@
+investor,human capital $,total wealth $,target share of wealth,target in stocks $,stocks held via job $,stocks to buy with savings $,share of savings in stocks
+No human capital,0.0,2000000.0,0.502,1003460.208,0.0,1003460.208,0.502
++ safe human capital,1960044.135,3960044.135,0.502,1986873.355,0.0,1986873.355,0.993
++ risky (stock-like) human capital,1960044.135,3960044.135,0.502,1986873.355,1960044.135,26829.22,0.013

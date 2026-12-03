@@ -1,0 +1,10 @@
+,"Slide 42 as shown (no interest, no premium)","10% down, premium added to loan, 25-year amortization","10% down, premium added to loan, 30-year amortization","Minimum down payment (6.875%), 30-year amortization"
+down payment $,80000.0,80000.0,80000.0,55000.0
+loan before premium $,720000.0,720000.0,720000.0,745000.0
+premium rate,0.0,0.031,0.033,0.042
+premium added to loan $,0.0,22320.0,23760.0,31290.0
+debt $,720000.0,742320.0,743760.0,776290.0
+leverage (price / down payment),10.0,10.0,10.0,14.545
+equity on day one $,80000.0,57680.0,56240.0,23710.0
+"return on down payment, price +5%",0.5,0.221,0.203,0.158
+"return on down payment, price -10%",-1.0,-1.279,-1.297,-2.023

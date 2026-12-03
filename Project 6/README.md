@@ -4,7 +4,7 @@
 
 ## Run the analysis
 
-Tested with Python 3.13.9 (Anaconda) on macOS: numpy 2.3.5, pandas 2.3.3, scipy 1.16.3, statsmodels 0.14.5, matplotlib 3.10.6 (openpyxl 3.1.5 and requests 2.32.5 only for `prepare_data.py`).
+Tested with Python 3.13.9 (Anaconda) on macOS: numpy 2.3.5, pandas 2.3.3, scipy 1.16.3, statsmodels 0.14.5, matplotlib 3.10.6 (openpyxl 3.1.5 and requests 2.32.5 only for `prepare_data.py`). The current notebook, including the later additions (Sections 7.2, 8, 9.3, 9.5, 10 and 10.1), was last run and verified end to end with Python 3.13.0, numpy 2.4.6, pandas 2.2.3, scipy 1.17.1, statsmodels 0.15.0 and matplotlib 3.11.2, offline, and reproduces every table; those versions are pinned in `requirements.txt`. Re-run it once in your own environment before submitting.
 
 ```bash
 jupyter nbconvert --to notebook --execute --inplace Project6_Canadian_Real_Estate.ipynb
@@ -32,9 +32,10 @@ Or open `Project6_Canadian_Real_Estate.ipynb` and **Restart Kernel and Run All**
 | `statcan_awe_14100223.csv` | Statistics Canada 14-10-0223-01 | Average weekly earnings (SA), Canada + AB/ON/BC/QC, 2001– | Human capital (req 9) |
 | `statcan_sfs_11100016.csv` | Statistics Canada 11-10-0016-01, Survey of Financial Security | Principal residence, mortgage, net worth by age group, 1999–2023 | Life cycle (req 8) |
 | `statcan_cmhc_rents_34100133.csv` | Statistics Canada 34-10-0133-01 (CMHC Rental Market Survey) | Average rents by unit size, Toronto, Vancouver, Calgary, Montreal, annual (October) 1987–2025; no national figure is published | Rental yield / imputed rent added to price-only indices (req 3) |
+| `compustat_secd_reit_cad.csv.gz` | WRDS, Compustat Daily Updates > Security Daily: library `compd`, file `secd` (product `comp_na_daily_all`), selected by SIC 6798, 1999-01-01 to 2026-12-01, no exchange or currency filter, downloaded 2026-12-03 (source data run through 2026-12-02); trimmed to the 287,912 rows quoted in Canadian dollars. **Manual WRDS extract: `prepare_data.py` does not produce it.** | Daily price, adjustment factor, total-return factor, shares; includes REITs that were later delisted | REIT index from individual stocks and survivorship (Section 10.1) |
 | `aqr_factors_canada.csv` | AQR "Betting Against Beta: Equity Factors, Monthly" (Canada column) | Canadian MKT, SMB, HML (FF and Devil), UMD, 1990–Sep 2026, **in USD** (long-short SMB/HML are close to currency-neutral; MKT is not, so use XIC for the market) | Size and value factors (req 7) |
 | `boc_bcpi_monthly.csv` | Bank of Canada commodity price index | Total, energy, metals | Optional commodities; oil and Calgary (req 5, 9) |
 
-Mortgage rules (5% / 10% minimum down payment, 30-year amortization for first-time buyers, stress test at the higher of 5.25% or rate + 2%) come from slide 42 and CMHC/OSFI; no download is needed.
+Mortgage rules come from slide 42 and CMHC / Finance Canada (in force since 15 December 2024): minimum down payment 5% of the first $500,000 and 10% of the rest up to $1.5 million; 30-year amortization for first-time buyers and new builds; CMHC premium **added to the loan** of 4.00% / 3.10% / 2.80% at loan-to-value 90.01-95% / 85.01-90% / 80.01-85%, plus a 0.20% surcharge when the amortization exceeds 25 years (3.30% at 10% down for a 30-year buyer). The stress test (qualify at the higher of 5.25% or the contract rate + 2 points) is the deck's figure on slide 42 and was **not independently verified**; it is displayed but used in no calculation. No download is needed.
 
 To refresh the data: `python prepare_data.py` (Python 3, `pandas`, `requests`, `openpyxl`).

@@ -1,0 +1,9 @@
+,,months,"survivors minus all, % p.a.",t (HAC),average number of REITs,average number of survivors
+value-weighted,"all months, 1999-2026",334.0,-0.376,-0.917,32.231,19.928
+value-weighted,1999-2006,95.0,0.031,0.027,21.842,8.747
+value-weighted,2007-2014,96.0,-0.344,-0.546,32.625,16.417
+value-weighted,2015-2026,143.0,-0.668,-1.773,38.867,29.713
+equal-weighted,"all months, 1999-2026",334.0,0.053,0.087,32.231,19.928
+equal-weighted,1999-2006,95.0,1.858,1.066,21.842,8.747
+equal-weighted,2007-2014,96.0,-0.769,-0.839,32.625,16.417
+equal-weighted,2015-2026,143.0,-0.594,-1.448,38.867,29.713

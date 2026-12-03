@@ -12,6 +12,10 @@ Sources follow the Ch. 5 & 11 slides (slides 9, 18, 22, 40-42, 54, 56, 58):
 Statistics Canada, Bank of Canada, Teranet-National Bank, CREA and an
 S&P/TSX Capped REIT index fund (iShares XRE) plus the S&P/TSX Composite (iShares XIC).
 
+Not produced by this script: data/raw/compustat_secd_reit_cad.csv.gz, a manual WRDS extract (Compustat Daily
+Updates > Security Daily, library compd, file secd, SIC 6798, 1999-01-01 to 2026-12-01, trimmed to rows quoted
+in Canadian dollars); it is used only in Section 10.1 of the notebook (REIT index from individual stocks, survivorship).
+
 Two inputs are manual downloads that must sit in `data/manual/` first:
   * House_Price_Index.csv  - Teranet-National Bank HPI (housepriceindex.ca)
   * iShares-SPTSX-Capped-REIT-Index-ETF_fund.xls - XRE "Download > Fund data" (blackrock.com/ca)
