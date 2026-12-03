@@ -1,0 +1,12 @@
+,value
+months,287.0
+stock index mean % p.a.,10.431
+"stock index, not winsorized, mean % p.a.",10.161
+XRE mean % p.a.,8.577
+"gap: index - XRE, pp",1.854
+"of which winsorizing, pp",0.27
+stock index alpha % p.a. (TSX + rates),1.764
+t(alpha),0.777
+beta TSX,0.741
+beta dy10,-0.042
+R2,0.52

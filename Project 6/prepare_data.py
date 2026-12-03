@@ -54,9 +54,9 @@ KEEP_COLS = ['REF_DATE', 'GEO', 'VECTOR', 'VALUE', 'STATUS', 'SYMBOL', 'UOM', 'S
 PROVINCES = ['Canada', 'Alberta', 'Ontario', 'British Columbia', 'Quebec']
 
 
-def fetch(url: str) -> bytes:
+def fetch(url: str, headers: dict | None = None) -> bytes:
     for attempt in range(3):
-        r = requests.get(url, headers=HEADERS, timeout=120)
+        r = requests.get(url, headers=HEADERS if headers is None else headers, timeout=120)
         if r.ok:
             time.sleep(0.3)
             return r.content
@@ -168,7 +168,8 @@ def get_aqr() -> None:
 
 # ---------------------------------------------------------------- Bank of Canada Valet
 def valet(series: list[str]) -> pd.DataFrame:
-    text = fetch(VALET.format(series=','.join(series))).decode('utf-8-sig')
+    # the Valet API refuses browser-like user agents (403), so use the library default
+    text = fetch(VALET.format(series=','.join(series)), headers={}).decode('utf-8-sig')
     start = text.index('"OBSERVATIONS"')
     return pd.read_csv(io.StringIO(text[start:].split('\n', 1)[1]))
 
@@ -195,9 +196,12 @@ def ishares_sheets(raw: bytes) -> dict[str, pd.DataFrame]:
 
 
 def get_ishares() -> None:
-    sources = {'XRE': (MANUAL / 'iShares-SPTSX-Capped-REIT-Index-ETF_fund.xls').read_bytes(),
-               'XIC': fetch(ISHARES_XIC),
-               'XRB': fetch(ISHARES_XRB)}
+    xre = MANUAL / 'iShares-SPTSX-Capped-REIT-Index-ETF_fund.xls'
+    sources = {'XIC': fetch(ISHARES_XIC), 'XRB': fetch(ISHARES_XRB)}
+    if xre.is_file():                       # manual download, not included in the submission
+        sources = {'XRE': xre.read_bytes(), **sources}
+    else:
+        print(f'  skipped XRE: manual file {xre.relative_to(ROOT)} not present; keeping data/raw/ishares_xre_*.csv')
     for tkr, raw in sources.items():
         for sheet, df in ishares_sheets(raw).items():
             save(df, f'ishares_{tkr.lower()}_{sheet.lower()}.csv', f'{tkr} {sheet}')
@@ -223,7 +227,11 @@ def get_crea() -> None:
 
 # ---------------------------------------------------------------- Teranet (manual)
 def get_teranet() -> None:
-    shutil.copy(MANUAL / 'House_Price_Index.csv', RAW / 'teranet_hpi.csv')
+    src = MANUAL / 'House_Price_Index.csv'
+    if not src.is_file():                   # manual download, not included in the submission
+        print(f'  skipped: manual file {src.relative_to(ROOT)} not present; keeping data/raw/teranet_hpi.csv')
+        return
+    shutil.copy(src, RAW / 'teranet_hpi.csv')
     print('  teranet_hpi.csv                    copied as published')
 
 

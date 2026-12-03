@@ -4,7 +4,12 @@
 
 ## Run the analysis
 
-Tested with Python 3.13.9 (Anaconda) on macOS: numpy 2.3.5, pandas 2.3.3, scipy 1.16.3, statsmodels 0.14.5, matplotlib 3.10.6 (openpyxl 3.1.5 and requests 2.32.5 only for `prepare_data.py`). The current notebook, including the later additions (Sections 7.2, 8, 9.3, 9.5, 10 and 10.1), was last run and verified end to end with Python 3.13.0, numpy 2.4.6, pandas 2.2.3, scipy 1.17.1, statsmodels 0.15.0 and matplotlib 3.11.2, offline, and reproduces every table; those versions are pinned in `requirements.txt`. Re-run it once in your own environment before submitting.
+**Language and packages.** Python 3.13.9 (Anaconda) on macOS. The submitted notebook was last run end to end, offline, from a clean copy of this folder with: numpy 2.3.5, pandas 2.3.3, scipy 1.16.3, statsmodels 0.14.5, matplotlib 3.10.6, ipykernel 6.31.0, nbconvert 7.16.6 (pinned in `requirements.txt`). `prepare_data.py` additionally needs requests 2.32.5 and openpyxl 3.1.5.
+
+**What to run, in order.** Only step 1 is needed to reproduce every table and figure.
+
+1. `Project6_Canadian_Real_Estate.ipynb`: the analysis. Reads only `data/raw/`, writes every table and figure to `output/`.
+2. *(Optional, not needed to reproduce the results)* `prepare_data.py`: re-downloads the public source extracts into `data/raw/` (internet needed). Values may differ slightly if a source has since revised its data.
 
 ```bash
 jupyter nbconvert --to notebook --execute --inplace Project6_Canadian_Real_Estate.ipynb
@@ -14,7 +19,7 @@ Or open `Project6_Canadian_Real_Estate.ipynb` and **Restart Kernel and Run All**
 
 ## Data
 
-`prepare_data.py` downloads every series (internet needed, run once) and writes untouched, trimmed extracts to `data/raw/`. The analysis reads only `data/raw/`. Two files are manual downloads placed in `data/manual/` first.
+`prepare_data.py` downloads every series (internet needed, run once) and writes untouched, trimmed extracts to `data/raw/`. The analysis reads only `data/raw/`, which is included in full. Three inputs are not produced by `prepare_data.py`: the Teranet index and the XRE fund file are manual downloads (the original files are not included in this submission; their contents are in `data/raw/teranet_hpi.csv` and `data/raw/ishares_xre_*.csv`), and the Compustat REIT file is a WRDS extract.
 
 | File in `data/raw/` | Source | Content | Used for |
 |---|---|---|---|
